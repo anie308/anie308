@@ -56,7 +56,7 @@ I enjoy exploring difficult problems, learning across disciplines, and building 
 
 💼 **LinkedIn:** [linkedin.com/in/aniebietobo](https://linkedin.com/in/aniebietobo)
 
-🌐 **Portfolio:** [jusrstadev.xyz](https://jusrstadev.xyz)
+🌐 **Portfolio:** [jurstadev.xyz](https://jurstadev.xyz)
 
 ---
 
