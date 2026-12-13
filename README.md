@@ -1,25 +1,78 @@
-- 👋 Hi, I’m Aniebiet Obo
-- 👀 I love creating magic with the development tools at my disposal
-- 🌱 I use  React, Typescript, Reactnative, Nodejs, Frontity and Hydrogen  to build scalable applicatios
-- 💞️ I’m looking to collaborate on frontend and backend projects for web and mobile applications 
-- 📫 How to reach me :
-- Email: aobo443@gmail.com
+# Hi, I'm Aniebiet Obo 👋
 
+### Software Engineer | Full-Stack & Mobile Developer | Quantitative Developer
 
+I build software products, scalable applications, and technology-driven solutions to real-world problems.
 
-<!---
-anie308/anie308 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-<img alt="'Contributions' Please refresh the page if the graph didnt show up" src="https://github-readme-activity-graph.vercel.app/graph?username=anie308&theme=dracula">
+My interests span full-stack engineering, mobile development, financial technology, and quantitative systems. I enjoy working across the stack, from crafting user experiences and designing backend architectures to exploring computational approaches to financial markets.
 
+I'm particularly interested in the intersection of software engineering, mathematics, financial markets, and systematic trading.
 
-<img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anie308&langs_count=5&theme=tokyonight">
+### 🛠️ Technologies & Tools
 
+**Frontend Development**
+- React.js
+- Next.js
+- TypeScript
+- React Native
+- Tailwind CSS
 
-<img alt="Github Trophies" src="https://github-profile-trophy.vercel.app/?username=anie308">
+**Backend Development**
+- Node.js
+- Express.js
+- REST APIs
+- PostgreSQL
 
+**Quantitative Development & Research**
+- Python
+- C++
+- Algorithmic Trading
+- Financial Market Data Analysis
+- Strategy Research & Backtesting
+- Statistical and Quantitative Methods
 
-<img alt="Github Stats" src="https://github-readme-stats.vercel.app/api/?username=anie308&count_private=true&theme=tokyonight&showicons=true">
+**Other Tools & Technologies**
+- Redux Toolkit
+- RTK Query
+- Shopify Hydrogen
+- WordPress
+- Git & GitHub
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=anie308)](https://git.io/streak-stats)
+### 🚀 Areas of Interest
+
+- **Software Engineering:** Building scalable web applications, mobile products, APIs, and distributed systems.
+- **Quantitative Development:** Developing computational tools, trading systems, and infrastructure for systematic financial research.
+- **Quantitative Research:** Exploring market behaviour, statistical models, financial data, and algorithmic trading strategies.
+- **Fintech:** Building technology that improves financial infrastructure and accessibility.
+- **Product Development:** Turning ideas into useful products through engineering and experimentation.
+
+### 🤝 Let's Collaborate
+
+I'm open to collaborating with engineers, researchers, and product builders on interesting software, fintech, and quantitative development projects.
+
+I enjoy exploring difficult problems, learning across disciplines, and building systems that create meaningful value.
+
+📧 **Email:** [aobo443@gmail.com](mailto:aobo443@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/aniebietobo](https://linkedin.com/in/aniebietobo)
+
+🌐 **Portfolio:** [jusrstadev.xyz](https://jusrstadev.xyz)
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=anie308&theme=tokyonight&show_icons=true&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=anie308&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/graph?username=anie308&theme=dracula" width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <i>Engineering products. Exploring markets. Building systems.</i>
+</p>
