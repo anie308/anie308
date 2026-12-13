@@ -4,7 +4,6 @@
 - 💞️ I’m looking to collaborate on frontend and backend projects for web and mobile applications 
 - 📫 How to reach me :
 - Email: aobo443@gmail.com
-- Whatsapp: https://wa.link/hnqm8i
 
 
 
